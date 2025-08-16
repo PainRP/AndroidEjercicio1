@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">prueba2</string>
+    <string name="tv_saludo">Ingresa tu saludo</string>
+    <string name="btn_saludo">Dame Click</string>
+</resources>
